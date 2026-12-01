@@ -1033,6 +1033,7 @@ body.nav-locked{ overflow: hidden; }
 
 .member-card h3{
     margin-top:1rem;
+    margin-bottom:0;
     font-family:var(--font-display);
     font-size:1.25rem;
     font-weight:600;
