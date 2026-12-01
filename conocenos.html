@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Conócenos · Cultura Oceánica · Fundación CIDEMAR</title>
+<meta name="description" content="Conoce a las personas que integran el Grupo de Trabajo Cultura Oceánica (GT COCEAN, CONA).">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="sea-critters" aria-hidden="true">
+  <img class="critter critter--lontra" src="images/lontra.png" alt="" loading="lazy" width="500" height="357">
+  <img class="critter critter--delfin" src="images/delfin.png" alt="" loading="lazy" width="500" height="342">
+  <img class="critter critter--medusa" src="images/medusa.png" alt="" loading="lazy" width="348" height="500">
+  <img class="critter critter--seal" src="images/seal.png" alt="" loading="lazy" width="500" height="341">
+</div>
+
+
+<header class="site-header" id="siteHeader">
+  <a class="brand" href="index.html">
+    <img class="brand-partner-logo" src="images/gt-cocean-logo.png" alt="GT-COCEAN">
+    <span>Cultura Oceánica</span>
+  </a>
+  <nav class="site-nav" id="siteNav">
+    <a href="index.html#portal">Portal</a>
+    <a href="index.html#principios">Principios</a>
+    <a href="index.html#noticias">Noticias</a>
+    <a href="index.html#lineas-accion">Líneas de acción</a>
+    <a href="index.html#origen">Origen</a>
+    <a href="conocenos.html" class="is-active">Conócenos</a>
+    <a href="index.html#mapa">Mapa</a>
+    <a href="recursos.html">Recursos</a>
+  </nav>
+
+  <button class="nav-toggle" id="navToggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="siteNav">
+    <span></span><span></span><span></span>
+  </button>
+
+  <div class="nav-overlay" id="navOverlay"></div>
+</header>
+
+<main>
+
+  <section class="page-hero">
+    <div class="page-hero-inner">
+      <p class="eyebrow">GT Cultura Oceánica &middot; CONA</p>
+      <h1>Conócenos</h1>
+      <p class="page-hero-lede">Las personas que integran el Grupo de Trabajo Cultura Oceánica.</p>
+    </div>
+    <svg class="hero-wave hero-wave--small" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0,48 C 240,82 480,8 720,38 C 960,68 1200,15 1440,45 L1440,90 L0,90 Z" fill="var(--color-foam)"/>
+    </svg>
+  </section>
+
+  <section class="members" id="miembros">
+    <div class="members-header">
+      <h2>Miembros</h2>
+    </div>
+
+    <div class="members-grid" id="membersGrid"></div>
+    <p class="members-status" id="membersStatus">Cargando miembros…</p>
+  </section>
+
+  <dialog class="member-dialog" id="memberDialog" aria-labelledby="memberDialogName">
+    <div class="member-dialog-card">
+      <button class="member-dialog-close" type="button" aria-label="Cerrar">&times;</button>
+      <div class="member-dialog-photo"></div>
+      <div class="member-dialog-body">
+        <p class="member-dialog-institution"></p>
+        <h2 class="member-dialog-name" id="memberDialogName"></h2>
+        <div class="member-dialog-bio"></div>
+        <div class="member-dialog-links"></div>
+      </div>
+    </div>
+  </dialog>
+
+  <section class="gallery is-hidden" id="galeria" aria-labelledby="galleryTitle">
+    <div class="members-header">
+      <h2 id="galleryTitle">Galería</h2>
+    </div>
+    <div class="gallery-grid" id="galleryGrid"></div>
+  </section>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Foto ampliada" hidden>
+    <button class="lightbox-btn lightbox-close" type="button" aria-label="Cerrar">&times;</button>
+    <button class="lightbox-btn lightbox-prev" type="button" aria-label="Foto anterior">&#8249;</button>
+    <figure class="lightbox-figure">
+      <img id="lightboxImg" alt="">
+      <figcaption id="lightboxCaption"></figcaption>
+    </figure>
+    <button class="lightbox-btn lightbox-next" type="button" aria-label="Foto siguiente">&#8250;</button>
+  </div>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-partner">
+      <img src="images/gt-cocean-logo.png" alt="GT-COCEAN · Grupo de Trabajo Cultura Oceánica Chile" width="192" height="300">
+      <span>GT&#8209;COCEAN Chile</span>
+    </div>
+
+    <div class="footer-contact">
+      <a href="https://www.fundacioncidemar.org/" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 2.5 15.3 0 18M12 3c-2.5 2.7-2.5 15.3 0 18"/></svg>
+        fundacioncidemar.org
+      </a>
+      <a href="https://www.instagram.com/fundacioncidemar/" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+        @fundacioncidemar
+      </a>
+    </div>
+  </div>
+  <p class="footer-copy">Página web hecha por Fundación CIDEMAR &middot; Cultura Oceánica &middot; Chile</p>
+</footer>
+
+<script src="conocenos.js"></script>
+</body>
+</html>
